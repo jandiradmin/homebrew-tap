@@ -1,15 +1,15 @@
 cask "exocommander" do
   version "0.9.0"
-  sha256 "e87bc231ba5a32d41ba1f6767f3fb9c7333affc1c088cd4853712a056e836a37"
+  sha256 "e87b0c1bc3196739ab5ab248deb51772395d8ece9a5edcae53cae5e1f364ee1c"
 
-  url "https://github.com/jandiradmin/ExoCommander/releases/download/v#{version}/ExoCommander-#{version}.zip"
+  url "https://git.exokey.top/yan/ExoCommander-releases/releases/download/v#{version}/ExoCommander-#{version}.zip"
   name "ExoCommander"
   desc "Two-panel file manager in the spirit of Far Manager and Total Commander"
   homepage "https://exocommander.top/"
 
   livecheck do
     url :url
-    strategy :github_latest
+    strategy :git
   end
 
   depends_on macos: :ventura
