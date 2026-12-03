@@ -1,15 +1,15 @@
 cask "exokey" do
-  version "0.2.0"
-  sha256 "a07c1a6808928e1669504029f12159b5ef3c3abe58c62a3ed5e07e81a2d03449"
+  version "0.3.1"
+  sha256 "a0f82ba608346e62039c2f071990fdd841f3a1716b298253cf00e0d1c6a025dd"
 
-  url "https://git.exokey.top/yan/ExoKey/releases/download/v#{version}/ExoKey-#{version}.zip"
+  url "https://github.com/jandiradmin/ExoKey/releases/download/v#{version}/ExoKey-#{version}.zip"
   name "ExoKey"
   desc "Keyboard layout auto-switcher (EN/UK/RU) with local AI autocomplete"
   homepage "https://exokey.top/"
 
   livecheck do
     url :url
-    strategy :git
+    strategy :github_releases
   end
 
   depends_on arch: :arm64
