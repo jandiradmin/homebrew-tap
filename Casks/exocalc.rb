@@ -1,15 +1,15 @@
 cask "exocalc" do
-  version "1.3.3"
-  sha256 "7a8d535d6af384360ee092d526544f5826f5710f4b16a1e7a4572daa2fa723e6"
+  version "1.3.4"
+  sha256 "f12712131276840956c050c617e554abd9522d91368c3101c8f2377181932c30"
 
-  url "https://git.exokey.top/yan/ExoCalc/releases/download/v#{version}/ExoCalc-macOS.zip"
+  url "https://github.com/jandiradmin/ExoCalc/releases/download/v#{version}/ExoCalc-macOS.zip"
   name "ExoCalc"
   desc "Notepad calculator with currencies, crypto, units and plain words"
-  homepage "https://git.exokey.top/yan/ExoCalc"
+  homepage "https://github.com/jandiradmin/ExoCalc"
 
   livecheck do
     url :url
-    strategy :git
+    strategy :github_latest
   end
 
   depends_on macos: :monterey
