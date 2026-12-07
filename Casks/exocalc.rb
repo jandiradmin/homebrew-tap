@@ -1,6 +1,6 @@
 cask "exocalc" do
-  version "1.3.4"
-  sha256 "f12712131276840956c050c617e554abd9522d91368c3101c8f2377181932c30"
+  version "1.3.5"
+  sha256 "1b95ee7ba354691958903c13322911e1dbafb4c87e9cc37b4b32c57c0ba7b89d"
 
   url "https://github.com/jandiradmin/ExoCalc/releases/download/v#{version}/ExoCalc-macOS.zip"
   name "ExoCalc"
@@ -23,8 +23,4 @@ cask "exocalc" do
     "~/Library/Preferences/com.jandiradmin.exocalc.plist",
   ]
 
-  caveats <<~EOS
-    ExoCalc is not notarized by Apple yet. On the first launch macOS will refuse to open it:
-    open System Settings → Privacy & Security and click "Open Anyway" next to ExoCalc.
-  EOS
 end
