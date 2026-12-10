@@ -29,8 +29,6 @@ cask "exotools" do
   ]
 
   caveats <<~EOS
-    ExoIPtools is not notarized by Apple yet. On the first launch macOS will refuse to open it:
-    open System Settings → Privacy & Security and click "Open Anyway" next to ExoIPtools.
     LAN scan asks for Local Network access; allow it to see devices and MAC addresses.
   EOS
 end
