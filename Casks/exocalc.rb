@@ -1,6 +1,6 @@
 cask "exocalc" do
-  version "1.5.0"
-  sha256 "8710c366055550d61a8390da971eae5decbde9f2eb6d724bbfd4273a48e5e0ab"
+  version "1.5.1"
+  sha256 "b399432896a2183816e9781d5038f1eebb896a3b4d8d0ba5087aee67ece7fe12"
 
   url "https://github.com/jandiradmin/ExoCalc/releases/download/v#{version}/ExoCalc-macOS.zip"
   name "ExoCalc"
