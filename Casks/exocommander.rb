@@ -1,6 +1,6 @@
 cask "exocommander" do
-  version "0.12.1"
-  sha256 "25d65cc0d92574f4cc723e5b653570fd31da2b2197e2f591770f5137ea558d1b"
+  version "0.12.2"
+  sha256 "eb2924e07083af1a0d20c06cfd3d1b183b174d9ca34193df287ac3fc382b3bee"
 
   url "https://github.com/jandiradmin/ExoCommander/releases/download/v#{version}/ExoCommander-#{version}.zip"
   name "ExoCommander"
