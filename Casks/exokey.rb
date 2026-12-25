@@ -1,6 +1,6 @@
 cask "exokey" do
-  version "0.3.2"
-  sha256 "10083517da9787add8f5bb7d7daa4d023c8bf1b52276638dfce070941c8d5362"
+  version "1.0.0"
+  sha256 "803721f9f9f7d559e3caaa292cb1b603b5d044ff71470001c2e8d9447233abb2"
 
   url "https://github.com/jandiradmin/ExoKey/releases/download/v#{version}/ExoKey-#{version}.zip"
   name "ExoKey"
@@ -25,8 +25,8 @@ cask "exokey" do
   ]
 
   caveats <<~EOS
-    ExoKey is not notarized by Apple yet. On the first launch macOS will refuse to open it:
-    open System Settings → Privacy & Security and click "Open Anyway" next to ExoKey.
-    Then allow ExoKey in System Settings → Privacy & Security → Accessibility and Input Monitoring.
+    Allow ExoKey in System Settings → Privacy & Security → Accessibility
+    (macOS 27.3 and later: System & App Protection Override) and Input Monitoring.
+    After an update from 0.3 macOS asks for these permissions once more.
   EOS
 end
