@@ -1,6 +1,6 @@
 cask "exocommander" do
-  version "1.1"
-  sha256 "834676ad8d9fbd342c22949253835bfe6a42bc067f2576f1c8d4345a18eeb302"
+  version "1.2"
+  sha256 "40e4ad1cde7a8cc1141f1957bd74ae14c314a008111a85746ebe381de3d579c8"
 
   url "https://github.com/jandiradmin/ExoCommander/releases/download/v#{version}/ExoCommander-#{version}.zip"
   name "ExoCommander"
@@ -12,6 +12,7 @@ cask "exocommander" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :ventura
 
   app "ExoCommander.app"
