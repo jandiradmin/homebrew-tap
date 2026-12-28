@@ -1,6 +1,6 @@
 cask "exotools" do
-  version "1.19.1"
-  sha256 "894bbe5344683e682b2c498dc59e4c54f52813927cd7117cc641b51235404eb0"
+  version "1.20.0"
+  sha256 "1d8075c21578681afbb92b9d75cb7311ca45c2263cff59fe6eba9f6faba8345f"
 
   url "https://github.com/jandiradmin/ExoTools/releases/download/v#{version}/ExoIPtools_#{version}_aarch64.dmg"
   name "ExoIPtools"
