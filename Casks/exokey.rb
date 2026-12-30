@@ -1,6 +1,6 @@
 cask "exokey" do
-  version "1.0.0"
-  sha256 "803721f9f9f7d559e3caaa292cb1b603b5d044ff71470001c2e8d9447233abb2"
+  version "1.1.0"
+  sha256 "efae62e1aabc391fb511efed3df25fd176cce20ec31bda141ef833798925e56b"
 
   url "https://github.com/jandiradmin/ExoKey/releases/download/v#{version}/ExoKey-#{version}.zip"
   name "ExoKey"
